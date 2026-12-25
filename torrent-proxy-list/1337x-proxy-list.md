@@ -12,7 +12,4 @@ description: >-
 | --------------------------------------------------------- | ------------------------------------------------------------------ | ------------------------------------------------------------ |
 | [**1337x.bz**](https://1337x.bz)                          | ![uk](https://thepiratebayproxy.github.io/assets/img/flags/uk.gif) | ![up](https://thepiratebayproxy.github.io/assets/img/up.png) |
 | [1337x.mirrorbay.org](https://1337x.mirrorbay.org)        | ![uk](https://thepiratebayproxy.github.io/assets/img/flags/uk.gif) | ![up](https://thepiratebayproxy.github.io/assets/img/up.png) |
-| [1337x.isworking.xyz](https://1337x.isworking.xyz/)       | ![uk](https://thepiratebayproxy.github.io/assets/img/flags/us.gif) | ![up](https://thepiratebayproxy.github.io/assets/img/up.png) |
-| [1337x.isworking.online](https://1337x.isworking.online/) | ![uk](https://thepiratebayproxy.github.io/assets/img/flags/us.gif) | ![up](https://thepiratebayproxy.github.io/assets/img/up.png) |
-| [1337x.isworking.site](https://1337x.isworking.site/)     | ![uk](https://thepiratebayproxy.github.io/assets/img/flags/us.gif) | ![up](https://thepiratebayproxy.github.io/assets/img/up.png) |
 
